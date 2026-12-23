@@ -6,6 +6,9 @@
 
 <h1>AGLLDiff: Guiding Diffusion Models Towards Unsupervised Training-free Real-world Low-light Image Enhancement</h1>
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+
 <div>
     <a href='https://lyl1015.github.io/' target='_blank'>Yunlong Lin</a><sup>1*</sup>&emsp;
     <a href='https://owen718.github.io/' target='_blank'>Tian Ye</a><sup>2*</sup>&emsp;
